@@ -6,7 +6,7 @@ My personal portfolio website. I'm a 4th-year Software Engineering student at In
 
 ## Features
 
-- Responsive design for phones, tablets and desktops
+- Optimized WebP images and responsive design for phones, tablets and desktops
 - Light and dark mode that remembers your choice
 - Project showcase with GitHub links and live demos
 - CV viewer: PDF on desktop, readable image on phones, plus a download button
