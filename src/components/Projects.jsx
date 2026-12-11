@@ -14,10 +14,9 @@ const projects = [
       'Node.js back end that serves blog content to the React client',
     ],
     tech: ['React.js', 'Tailwind CSS', 'Node.js'],
-    image: '/assets/blog.png',
+    image: '/assets/blog.webp',
     github: 'https://github.com/tewa0121/smart-blog-platform',
     demo: 'https://smart-blog-platform.vercel.app',
-    isNew: true,
   },
   {
     title: 'Global Sentiment Tracker',
@@ -27,21 +26,20 @@ const projects = [
       'Node.js server that supplies sentiment data to the interface',
     ],
     tech: ['React.js', 'Tailwind CSS', 'Node.js'],
-    image: '/assets/sentiment.png',
+    image: '/assets/sentiment.webp',
     github: 'https://github.com/tewa0121/Global-Sentiment-Tracker',
     demo: '',
-    isNew: true,
   },
   {
     title: 'Smart Agriculture Management System',
-    description: 'Real-time crop health, soil moisture monitoring, and farm analytics platform.',
+    description: 'Crop health, soil moisture monitoring and farm analytics platform for smarter farm decisions.',
     features: [
-      'REST endpoints for live data handling',
+      'REST endpoints for sensor readings and resource data',
       'Normalized MySQL schemas for sensor and resource records',
       'Responsive metrics display',
     ],
     tech: ['React.js', 'Node.js', 'Express', 'MySQL'],
-    image: '/assets/smart.png',
+    image: '/assets/smart.webp',
     github: 'https://github.com/tewa0121/smart-agriculture-management-system',
     demo: '',
   },
@@ -53,7 +51,7 @@ const projects = [
       'Frontend state integrated with database queries',
     ],
     tech: ['React.js', 'Node.js', 'Express', 'MySQL', 'JavaScript'],
-    image: '/assets/restaurant.png',
+    image: '/assets/restaurant.webp',
     github: 'https://github.com/tewa0121/Restaurant-Management-System',
     demo: '',
   },
@@ -66,16 +64,16 @@ const projects = [
       'Modules for appointments, billing, pharmacy and laboratory',
     ],
     tech: ['React.js', 'Node.js', 'Express', 'MySQL'],
-    image: '/assets/hospital.png',
+    image: '/assets/hospital.webp',
     github: 'https://github.com/tewa0121/HOSPITAL-MANAGEMENT-SYSTEM',
     demo: 'https://hospital-igh.vercel.app',
   },
   {
     title: 'Personal Expense Tracker',
     description: 'Financial tracking web tool for recording and visualizing personal budgets.',
-    features: ['Real-time responsive interface', 'Mobile-first design'],
+    features: ['Responsive interface with clear budget summaries', 'Mobile-first design'],
     tech: ['React.js', 'Tailwind CSS', 'JavaScript'],
-    image: '/assets/expense.png',
+    image: '/assets/expense.webp',
     github: 'https://github.com/tewa0121/expense-tracker',
     demo: 'https://expense-tracker-21.vercel.app',
   },
@@ -93,7 +91,7 @@ const Projects = () => {
           {projects.map((proj) => (
             <div
               key={proj.title}
-              className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden shadow-md flex flex-col justify-between"
+              className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
             >
               <div>
                 <div className="relative">
@@ -103,18 +101,13 @@ const Projects = () => {
                     width="600"
                     height="340"
                     loading="lazy"
-                    className="w-full h-52 object-cover"
+                    className="w-full h-52 object-cover object-top"
                     onError={(e) => {
                       e.currentTarget.onerror = null;
                       e.currentTarget.src = FALLBACK_IMAGE;
                     }}
                   />
-                  {proj.isNew && (
-                    <span className="absolute top-3 left-3 bg-green-600 text-white text-xs font-bold px-2.5 py-1 rounded-full shadow">
-                      New
-                    </span>
-                  )}
-                </div>
+                                  </div>
                 <div className="p-6">
                   <h3 className="text-xl font-bold text-black dark:text-white mb-2">{proj.title}</h3>
                   <p className="text-gray-600 dark:text-gray-300 text-sm mb-4 leading-relaxed">{proj.description}</p>
