@@ -15,21 +15,17 @@ import { VscVscode } from 'react-icons/vsc';
 import { TbApi } from 'react-icons/tb';
 import { Lightbulb, Users, MessageCircle, Clock } from 'lucide-react';
 
-// Keep this list in sync with the CV
 const skillCategories = [
   {
     category: 'Programming Languages',
     skills: [
       { name: 'JavaScript', Icon: SiJavascript, color: 'text-yellow-500' },
-      { name: 'C++', Icon: SiCplusplus, color: 'text-[#00599C]' },
-      { name: 'PHP', Icon: FaPhp, color: 'text-[#777BB4]' },
     ],
   },
   {
     category: 'Frontend',
     skills: [
       { name: 'React.js', Icon: FaReact, color: 'text-[#61DAFB]' },
-      { name: 'Next.js', Icon: SiNextdotjs, color: 'text-black dark:text-white' },
       { name: 'Tailwind CSS', Icon: SiTailwindcss, color: 'text-[#06B6D4]' },
       { name: 'HTML5', Icon: FaHtml5, color: 'text-[#E34F26]' },
       { name: 'CSS3', Icon: FaCss3Alt, color: 'text-[#1572B6]' },
@@ -52,6 +48,14 @@ const skillCategories = [
       { name: 'Postman', Icon: SiPostman, color: 'text-[#FF6C37]' },
       { name: 'VS Code', Icon: VscVscode, color: 'text-[#007ACC]' },
       { name: 'Vercel', Icon: SiVercel, color: 'text-black dark:text-white' },
+    ],
+  },
+  {
+    category: 'Also Familiar With',
+    skills: [
+      { name: 'C++', Icon: SiCplusplus, color: 'text-[#00599C]' },
+      { name: 'PHP', Icon: FaPhp, color: 'text-[#777BB4]' },
+      { name: 'Next.js', Icon: SiNextdotjs, color: 'text-black dark:text-white' },
     ],
   },
   {
